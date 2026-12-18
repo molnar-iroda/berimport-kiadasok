@@ -7,7 +7,17 @@ felhasználó pedig egyenként dönt róluk.
 Ebben a tárolóban a program **telepítői**, az ügyfeleknek szóló **egységes jelenléti ív sablon** és ez a leírás van.
 **Forráskód és adat nincs itt.**
 
-> **[A legújabb verzió letöltése](https://github.com/molnar-iroda/berimport-kiadasok/releases/latest)** ·
+<p align="center">
+  <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/latest/download/Berimport-Windows.exe"><img src="kepek/gomb-windows.svg" alt="Letöltés Windowsra (legfrissebb verzió)" width="380"></a>
+  &nbsp;
+  <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/latest/download/Berimport-Mac.dmg"><img src="kepek/gomb-mac.svg" alt="Letöltés Macre (legfrissebb verzió)" width="380"></a>
+</p>
+
+<p align="center">
+  Régebbi, Intel-processzoros Mac: <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/latest/download/Berimport-Mac-Intel.dmg">letöltés Intel Macre</a> ·
+  <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/latest">minden fájl és a változások</a>
+</p>
+
 > **[Jelenléti ív sablon](sablon/Egyseges-jelenleti-iv-MP-JELENLETI-1.0.xlsx)** ·
 > **[A sablon kitöltési útmutatója](sablon/KITOLTESI-UTMUTATO.md)**
 
@@ -58,14 +68,15 @@ A Bérimport ezekből elkészíti azokat a CSV-fájlokat, amelyeket a Nexon **Á
 
 ## Letöltés
 
-**[A legújabb verzió](https://github.com/molnar-iroda/berimport-kiadasok/releases/latest)** – a lap alján, az
+A legegyszerűbb a lap tetején lévő két nagy gomb: mindig a legfrissebb telepítőt töltik le. A többi fájl
+**[a legújabb kiadásnál](https://github.com/molnar-iroda/berimport-kiadasok/releases/latest)** van, a lap alján, az
 *Assets* részben.
 
 | Gép | Melyik fájl kell? |
 |---|---|
-| Windows 10 vagy 11 | `Berimport-telepito-<verzió>.exe` |
-| Mac Apple-processzorral (M1, M2, M3, M4…) | `Berimport-<verzió>-mac-arm64.dmg` |
-| Mac Intel-processzorral | `Berimport-<verzió>-mac-x64.dmg` |
+| Windows 10 vagy 11 | `Berimport-Windows.exe` (ugyanaz, mint a `Berimport-telepito-<verzió>.exe`) |
+| Mac Apple-processzorral (M1, M2, M3, M4…) | `Berimport-Mac.dmg` (ugyanaz, mint a `Berimport-<verzió>-mac-arm64.dmg`) |
+| Mac Intel-processzorral | `Berimport-Mac-Intel.dmg` (ugyanaz, mint a `Berimport-<verzió>-mac-x64.dmg`) |
 
 Hogy milyen Maced van: bal felső Apple-menü () → **Erről a Macről** → a *Chip* vagy *Processzor* sor.
 
