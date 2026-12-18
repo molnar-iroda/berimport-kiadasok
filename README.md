@@ -8,13 +8,13 @@ Ebben a tárolóban a program **telepítői**, az ügyfeleknek szóló **egység
 **Forráskód és adat nincs itt.**
 
 <p align="center">
-  <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/latest/download/Berimport-Windows.exe"><img src="kepek/gomb-windows.svg" alt="Letöltés Windowsra (legfrissebb verzió)" width="380"></a>
+  <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/download/v0.3.0/Berimport-telepito-0.3.0.exe"><img src="kepek/gomb-windows.svg" alt="Letöltés Windowsra (legfrissebb verzió)" width="380"></a>
   &nbsp;
-  <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/latest/download/Berimport-Mac.dmg"><img src="kepek/gomb-mac.svg" alt="Letöltés Macre (legfrissebb verzió)" width="380"></a>
+  <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/download/v0.3.0/Berimport-0.3.0-mac-arm64.dmg"><img src="kepek/gomb-mac.svg" alt="Letöltés Macre (legfrissebb verzió)" width="380"></a>
 </p>
 
 <p align="center">
-  Régebbi, Intel-processzoros Mac: <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/latest/download/Berimport-Mac-Intel.dmg">letöltés Intel Macre</a> ·
+  Régebbi, Intel-processzoros Mac: <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/download/v0.3.0/Berimport-0.3.0-mac-x64.dmg">letöltés Intel Macre</a> ·
   <a href="https://github.com/molnar-iroda/berimport-kiadasok/releases/latest">minden fájl és a változások</a>
 </p>
 
@@ -74,9 +74,9 @@ A legegyszerűbb a lap tetején lévő két nagy gomb: mindig a legfrissebb tele
 
 | Gép | Melyik fájl kell? |
 |---|---|
-| Windows 10 vagy 11 | `Berimport-Windows.exe` (ugyanaz, mint a `Berimport-telepito-<verzió>.exe`) |
-| Mac Apple-processzorral (M1, M2, M3, M4…) | `Berimport-Mac.dmg` (ugyanaz, mint a `Berimport-<verzió>-mac-arm64.dmg`) |
-| Mac Intel-processzorral | `Berimport-Mac-Intel.dmg` (ugyanaz, mint a `Berimport-<verzió>-mac-x64.dmg`) |
+| Windows 10 vagy 11 | `Berimport-telepito-<verzió>.exe` |
+| Mac Apple-processzorral (M1, M2, M3, M4…) | `Berimport-<verzió>-mac-arm64.dmg` |
+| Mac Intel-processzorral | `Berimport-<verzió>-mac-x64.dmg` |
 
 Hogy milyen Maced van: bal felső Apple-menü () → **Erről a Macről** → a *Chip* vagy *Processzor* sor.
 
@@ -469,6 +469,7 @@ Nexon-fájlt vagy biztonsági mentést ne küldj.
 
 | Verzió | Mi újság? |
 |---|---|
+| **0.3.0** | Az ügyféllel egyeztetett pótlékszabályok: műszakpótlék minden délutáni műszakra, állásidő napjai a beállításokban; kézi tételek (pl. kölcsöntörlesztés, fizetési előleg) és kézzel ellenőrzendő távollétek (apaszabadság, munkabaleset) jelzése; prémium és 13. havi juttatás; ugyanaz a dolgozó több fájlban is érkezhet. |
 | **0.2.0** | Az első kiadás: asztali program Windowsra és Macre, automatikus frissítéssel; ügyfélkezdőlap, dolgozótörzs, előzmények; hiánylista és megjelölt Excel-fájlok; Nexon-próba, ellenőrző összesítő, döntési napló; mappafigyelés; súgó és bemutató. |
 
 Az egyes kiadások részletei a [kiadások oldalán](https://github.com/molnar-iroda/berimport-kiadasok/releases) vannak.
